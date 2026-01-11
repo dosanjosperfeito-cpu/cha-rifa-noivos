@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Chá Rifa dos Noivos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #fff5f5;
+  margin: 0;
+  text-align: center;
+}
+header {
+  background: #b30000;
+  color: white;
+  padding: 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+  gap: 10px;
+  padding: 20px;
+}
+.number {
+  padding: 15px;
+  border-radius: 8px;
+  background: #eee;
+  cursor: pointer;
+}
+.paid {
+  background: #b30000;
+  color: white;
+  cursor: not-allowed;
+}
+footer {
+  padding: 15px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>Chá Rifa dos Noivos 💍</h2>
+  <p>Faça parte da nossa história de amor 💕<br>
+  Escolha seu número por <strong>R$25</strong></p>
+</header>
+
+<div class="grid" id="grid"></div>
+
+<footer>
+  <p>PIX: <strong>31999207388</strong></p>
+  <p>Após o pagamento, aguarde a confirmação.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
